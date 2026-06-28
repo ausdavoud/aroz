@@ -1,0 +1,451 @@
+[
+  {
+    "name": "رمل مثمن سالم",
+    "feet": [
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "رمل مثمن محذوف",
+    "feet": [
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فلعن",
+        "canonical": ["-", "-"],
+        "variants": [
+          { "name": "فعلن", "pattern": ["U", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "رمل مسدس سالم",
+    "feet": [
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "رمل مسدس محذوف",
+    "feet": [
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "فلعن",
+        "canonical": ["-", "-"],
+        "variants": [
+          { "name": "فعلن", "pattern": ["U", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "هزج مثمن سالم",
+    "feet": [
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "هزج مسدس سالم",
+    "feet": [
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "هزج مسدس محذوف",
+    "feet": [
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیل",
+        "canonical": ["U", "-", "-"],
+        "variants": []
+      }
+    ]
+  },
+  {
+    "name": "هزج مثمن اخرب",
+    "feet": [
+      {
+        "name": "مفعول",
+        "canonical": ["-", "-"],
+        "variants": []
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مفاعیلن",
+        "canonical": ["U", "-", "-", "-"],
+        "variants": [
+          { "name": "مفاعیل", "pattern": ["U", "-", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "متقارب مثمن سالم",
+    "feet": [
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "متقارب مثمن محذوف",
+    "feet": [
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعل",
+        "canonical": ["U", "-"],
+        "variants": []
+      }
+    ]
+  },
+  {
+    "name": "متقارب مسدس محذوف",
+    "feet": [
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعولن",
+        "canonical": ["U", "-", "-"],
+        "variants": [
+          { "name": "فعول", "pattern": ["U", "-"] }
+        ]
+      },
+      {
+        "name": "فعل",
+        "canonical": ["U", "-"],
+        "variants": []
+      }
+    ]
+  },
+  {
+    "name": "رجز مثمن سالم",
+    "feet": [
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      },
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      },
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      },
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "رجز مسدس سالم",
+    "feet": [
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      },
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      },
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "متفعلن", "pattern": ["U", "U", "U", "-"] },
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "کامل مثمن سالم",
+    "feet": [
+      {
+        "name": "متفاعلن",
+        "canonical": ["U", "U", "-", "-"],
+        "variants": [
+          { "name": "مفاعلن", "pattern": ["U", "-", "U", "-"] },
+          { "name": "متفاعل", "pattern": ["U", "U", "-", "U"] }
+        ]
+      },
+      {
+        "name": "متفاعلن",
+        "canonical": ["U", "U", "-", "-"],
+        "variants": [
+          { "name": "مفاعلن", "pattern": ["U", "-", "U", "-"] },
+          { "name": "متفاعل", "pattern": ["U", "U", "-", "U"] }
+        ]
+      },
+      {
+        "name": "متفاعلن",
+        "canonical": ["U", "U", "-", "-"],
+        "variants": [
+          { "name": "مفاعلن", "pattern": ["U", "-", "U", "-"] },
+          { "name": "متفاعل", "pattern": ["U", "U", "-", "U"] }
+        ]
+      },
+      {
+        "name": "متفاعلن",
+        "canonical": ["U", "U", "-", "-"],
+        "variants": [
+          { "name": "مفاعلن", "pattern": ["U", "-", "U", "-"] },
+          { "name": "متفاعل", "pattern": ["U", "U", "-", "U"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "خفیف مسدس محذوف",
+    "feet": [
+      {
+        "name": "فاعلاتن",
+        "canonical": ["-", "U", "-", "-"],
+        "variants": [
+          { "name": "فعلاتن", "pattern": ["U", "U", "-", "-"] }
+        ]
+      },
+      {
+        "name": "مستفعلن",
+        "canonical": ["-", "-", "U", "-"],
+        "variants": [
+          { "name": "مفتعلن", "pattern": ["-", "U", "U", "-"] }
+        ]
+      },
+      {
+        "name": "فاعلن",
+        "canonical": ["-", "U", "-"],
+        "variants": [
+          { "name": "فعلن", "pattern": ["U", "U", "-"] }
+        ]
+      }
+    ]
+  }
+]
