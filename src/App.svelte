@@ -214,8 +214,10 @@
       bind:value={inputText}
       on:input={handleInput}
       placeholder="شعر یا مصرع را اینجا بنویسید…"
-      dir="rtl" rows="3" spellcheck="false"
-    />
+      dir="rtl"
+      rows="3"
+      spellcheck="false"
+    ></textarea>
     <div class="input-row">
       <button class="btn-example" on:click={loadExample}>
         نمونه ← چونکه پروانه‌ی دل…
@@ -319,6 +321,7 @@
     on:click|stopPropagation
     on:keydown|stopPropagation
     dir="rtl"
+    tabindex=0
   >
     <!-- Split options -->
     {#if opts.length > 0}
